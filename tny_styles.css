@@ -6,23 +6,6 @@
         url('segment14.ttf') format('truetype');
 }
 
-/*
-   New Perspectives on HTML5 and CSS3, 8th Edition
-   Tutorial 9
-   Tutorial Case
-
-   Tulsa's New Year's Bash Layout Style Sheet
-  
-   Filename: tny_styles.css
-
-   Segment14 font designed by Paul Flo Williams. Download at:
-   http://www.1001fonts.com/segment14-font.html#styles
-
-*/
-
-
-/* HTML and Body styles */
-
 html {
    background: linear-gradient(to bottom, rgb(120, 23, 84), rgb(51, 51, 51));
    font-family: Verdana, Geneva, sans-serif;
@@ -38,7 +21,6 @@ body {
 }
 
 
-/* Header styles */
 
 header img#logoImg {
    display: block;
@@ -75,7 +57,6 @@ header > h2 {
    color: rgba(255, 192, 82, 0.8);
 }
 
-/* Navigation list styles */
 
 header nav.horizontal {
    position: absolute;
@@ -114,7 +95,6 @@ nav.horizontal ul li a:hover {
    background-color: rgba(255, 192, 88, 0.5);
 }
 
-/* Time Clock Styles */
 
 div#dateNow {
    display: block;
@@ -131,7 +111,6 @@ div#dateNow {
    font-weight: normal;
 }
 
-/* Styles for the Countdown Clock */
 
 div#countdown {
    position: absolute;
@@ -164,7 +143,6 @@ div#countdown div span {
    font-size: 2em;   
 }
 
-/* Article Styles */
 
 article { 
    background: white;
@@ -183,20 +161,17 @@ section p {
    margin: 20px;
 }
 
-/*Section 1 styles */
 
 article section:nth-of-type(1) {
    background-color: rgba(255, 192, 0, 0.6);
 }
 
-/* Section 2 styles */
 
 article section:nth-of-type(2) {
    background-color: rgba(255, 192, 0, 0.5);
 }
 
 
-/* Vertical navigation list styles */
 
 nav.vertical {
    background-color: rgba(255, 192, 0, 0.7);
@@ -235,7 +210,6 @@ nav.vertical ul li a:hover {
 }
 
 
-/* Page footer styles */
 
 footer {
    clear: left;
@@ -253,10 +227,7 @@ footer address {
    color: white;
 }
 
-/* =============================================
-   Tablet and Desktop Styles: greater than 510px
-   =============================================
-*/
+
 @media only screen and (min-width:511px) {
    
    header > h1 {
@@ -281,10 +252,7 @@ footer address {
    }     
 }
 
-/* =============================================
-   Tablet and Desktop Styles: greater than 640px
-   =============================================
-*/
+
 @media only screen and (min-width:641px) {
       
    header > h1 {
@@ -314,10 +282,7 @@ footer address {
    }   
 }
 
-/* =============================================
-   Tablet and Desktop Styles: greater than 720px
-   =============================================
-*/
+
 @media only screen and (min-width: 721px) {
    header > h1 {
       font-size: 3.3em;
@@ -338,10 +303,7 @@ footer address {
    }      
 }
 
-/* =============================================
-   Tablet and Desktop Styles: greater than 1020px
-   =============================================
-*/
+
 @media only screen and (min-width: 1021px) {
 
    body {
